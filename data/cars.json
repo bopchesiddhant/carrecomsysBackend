@@ -1,0 +1,75 @@
+[
+  {
+    "id": "swift-2024",
+    "name": "Maruti Swift",
+    "type": "hatchback",
+    "price": 850000,
+    "fuel": "petrol",
+    "fuelUsage": 5.2
+  },
+  {
+    "id": "i20-2024",
+    "name": "Hyundai i20",
+    "type": "hatchback",
+    "price": 1020000,
+    "fuel": "petrol",
+    "fuelUsage": 5.8
+  },
+  {
+    "id": "city-2024",
+    "name": "Honda City",
+    "type": "sedan",
+    "price": 1450000,
+    "fuel": "petrol",
+    "fuelUsage": 6.3
+  },
+  {
+    "id": "verna-2024",
+    "name": "Hyundai Verna",
+    "type": "sedan",
+    "price": 1550000,
+    "fuel": "petrol",
+    "fuelUsage": 6.5
+  },
+  {
+    "id": "nexon-2024",
+    "name": "Tata Nexon",
+    "type": "suv",
+    "price": 1350000,
+    "fuel": "diesel",
+    "fuelUsage": 5.9
+  },
+  {
+    "id": "creta-2024",
+    "name": "Hyundai Creta",
+    "type": "suv",
+    "price": 1750000,
+    "fuel": "diesel",
+    "fuelUsage": 6.6
+  },
+  {
+    "id": "ertiga-2024",
+    "name": "Maruti Ertiga",
+    "type": "mpv",
+    "price": 1250000,
+    "fuel": "petrol",
+    "fuelUsage": 6.4
+  },
+  {
+    "id": "jeep-2024",
+    "name": "jeep compass",
+    "type": "mpv",
+    "price": 1350000,
+    "fuel": "diesel",
+    "fuelUsage": 4.4
+  },
+  {
+    "id": "innova-2024",
+    "name": "Toyota Innova Crysta",
+    "type": "mpv",
+    "price": 2350000,
+    "fuel": "diesel",
+    "fuelUsage": 7.6
+  }
+]
+
